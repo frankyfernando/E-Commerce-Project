@@ -1,0 +1,129 @@
+.LoginPage{
+    display: flex;
+    border-radius: 20px;
+    width: auto;
+    background-color: white;
+    box-shadow: 2px 2px 5px rgb(167, 167, 167), -2px 2px 4px rgb(112, 112, 112);
+    overflow: hidden;
+}
+.LoginPage img{
+    height: auto;
+    width: auto;
+    margin-right: 40px;
+}
+.passwordLabel, .emailLabel{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.passwordLabel p, .emailLabel p{
+    position: absolute;
+    left: 20px;
+    top: 1px;
+}
+.passwordLabel input, .emailLabel input{
+    padding: 0px 50px;
+    margin-top: 5px;
+    width: calc(100% - 60px);
+    height: 40px;
+    border: 1px solid rgb(107, 107, 107);
+    border-radius: 5px;
+}
+
+.formLogin{
+    margin-right: 40px;
+    margin-top: 40px;
+}
+
+.passwordForm, .emailForm{
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.passwordForm label, .emailForm label{
+    font-size: 18px;
+}
+
+.passwordContainer{
+    display: flex;
+    justify-content: space-between;
+}
+
+.passwordContainer > p{
+    color: rgb(76, 0, 255);
+    font-size: medium;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.passwordContainer > p:hover{
+    text-decoration: underline;
+}
+
+.showPassword{
+    display: flex;
+    margin-bottom: 10px;
+    gap: 5px;
+}
+
+.showPassword input{
+    cursor: pointer;
+}
+
+.LoginBtn{
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 3em;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgb(76, 0, 255);
+    margin-top: -10px;
+}
+
+.LoginBtn:hover{
+    background: linear-gradient(rgb(93, 24, 255), rgb(109, 31, 253));
+}
+.other-method p{
+    text-align: center;
+    font-weight: bold;
+}
+.buttonMethod{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.buttonMethod button{
+    border: none;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 2px solid rgb(182, 182, 182);
+    background-color: rgb(248, 248, 248);
+}
+
+.buttonMethod button:hover{
+    background-color: aliceblue;
+    box-shadow: 1px 2px rgb(209, 209, 209), 1px 2px 2px rgb(209, 209, 209) inset;
+}
+
+.daftar p{
+    text-align: center;
+    margin: 20px 0px;
+}
+
+.daftar p span{
+    color: rgb(76, 0, 255);
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.daftar p span:hover{
+    text-decoration: underline;
+}
+
