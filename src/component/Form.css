@@ -1,0 +1,13 @@
+.LoginPage{
+    display: flex;
+    border-radius: 20px;
+    width: auto;
+    background-color: white;
+    box-shadow: 2px 2px 5px rgb(167, 167, 167), -2px 2px 4px rgb(112, 112, 112);
+    overflow: hidden;
+}
+.LoginPage img{
+    height: auto;
+    width: auto;
+    margin-right: 60px;
+}

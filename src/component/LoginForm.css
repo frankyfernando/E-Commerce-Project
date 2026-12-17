@@ -1,49 +1,10 @@
-.LoginPage{
-    display: flex;
-    border-radius: 20px;
-    width: auto;
-    background-color: white;
-    box-shadow: 2px 2px 5px rgb(167, 167, 167), -2px 2px 4px rgb(112, 112, 112);
-    overflow: hidden;
-}
-.LoginPage img{
-    height: auto;
-    width: auto;
-    margin-right: 40px;
-}
-.passwordLabel, .emailLabel{
-    position: relative;
-    display: flex;
-    align-items: center;
-}
-.passwordLabel p, .emailLabel p{
-    position: absolute;
-    left: 20px;
-    top: 1px;
-}
-.passwordLabel input, .emailLabel input{
-    padding: 0px 50px;
-    margin-top: 5px;
-    width: calc(100% - 60px);
-    height: 40px;
-    border: 1px solid rgb(107, 107, 107);
-    border-radius: 5px;
-}
-
 .formLogin{
     margin-right: 40px;
     margin-top: 40px;
 }
-
-.passwordForm, .emailForm{
-    margin-top: 20px;
-    font-weight: bold;
+.formLogin h1{
+    font-size: 25px;
 }
-
-.passwordForm label, .emailForm label{
-    font-size: 18px;
-}
-
 .passwordContainer{
     display: flex;
     justify-content: space-between;
@@ -126,4 +87,3 @@
 .daftar p span:hover{
     text-decoration: underline;
 }
-
